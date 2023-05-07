@@ -20,4 +20,4 @@
 
 ## Figma Stylesheet
 
-<img width="996" alt="STYLESHEET (1)" src="https://user-images.githubusercontent.com/95627941/236686124-a14f8013-d7ba-418a-85a1-477878bfa33c.png">
+<img width="996" alt="STYLESHEET (2)" src="https://user-images.githubusercontent.com/95627941/236686382-28327cc8-30d4-40df-a5eb-23492f23801e.png">
