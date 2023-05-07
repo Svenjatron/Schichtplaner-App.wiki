@@ -17,3 +17,7 @@
 ## Benutzer:innenverwaltung
 
 <img width="230" alt="BENUTZER_INNNENVERWALTUNG" src="https://user-images.githubusercontent.com/95627941/236685647-29ba833a-dce8-4650-b0d4-f44c39a9af11.png">
+
+## Figma Stylesheet
+
+<img width="996" alt="STYLESHEET (1)" src="https://user-images.githubusercontent.com/95627941/236686124-a14f8013-d7ba-418a-85a1-477878bfa33c.png">
