@@ -4,6 +4,8 @@
 
 ## Startseite
 
+Die Startseite ermöglicht den Zugriff auf alle Bereiche der Anwendung. Der generierte Schichtplan kann eingesehen werden. Außerdem können Mitarbeiter:innen ihre Verfügbarkeiten eintragen. In der Benutzer:innenverwaltung können neue Benutzer angelegt oder gespeichert werden.
+
 <img width="230" alt="STARTSEITE" src="https://user-images.githubusercontent.com/95627941/236685518-0f80d8c8-d474-4557-8df6-137810da3ef5.png">
 
 ## Schichtplan einsehen
