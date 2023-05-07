@@ -1,5 +1,7 @@
 ## LOADING SCREEN
+
 <img width="430" alt="LOADING SCREEN" src="https://user-images.githubusercontent.com/95627941/236685504-cdb21010-42d2-4b02-a9e1-a85bd43403ba.png">
+
 ## STARTSEITE
 <img width="430" alt="STARTSEITE" src="https://user-images.githubusercontent.com/95627941/236685518-0f80d8c8-d474-4557-8df6-137810da3ef5.png">
 ## SCHICHTPLAN EINSEHEN
