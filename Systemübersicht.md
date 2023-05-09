@@ -1,1 +1,4 @@
-![APP ENTWICKLUNG](https://user-images.githubusercontent.com/95627941/236845417-b84fbd14-7bb3-4c22-be26-cfe226466df1.png)
+
+[Shedula Systemübersicht.pdf](https://github.com/Svenjatron/Schichtplaner-App/files/11431595/Shedula.Systemubersicht.pdf)
+
+Nach dem Start der Anwendung hat der:die User:in die Wahl zwischen der Ersteinrichtung des Systems mit Admin- und Mitarbeiter:innen-Registrierung und dem Login. Nach dem Login kann man auf alle Funktionen der Anwendung zugreifen. 
