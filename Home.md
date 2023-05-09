@@ -4,5 +4,6 @@
 
 ## Die Schichtplaner-App Shedula
 
-Die Schichtplaner-App ermöglicht es Mitarbeiter:innen einer Firma, ihre Verfügbarkeiten und Wochenarbeitsstunden bequem einzutragen. Außerdem kann die Firmenleitung die nötigen Arbeitsstunden eintragen. Basierend auf diesen Informationen erstellt die App automatisch einen Schichtplan, der den Bedürfnissen der Mitarbeiter:innen und des Unternehmens gerecht wird. Mitarbeiter:innen bekommen einen personalisierten Arbeitsplan. Die App erleichtert die Planung und Organisation von Schichten erheblich und kann dazu beitragen, Zeit und Ressourcen zu sparen. 
+Shedula ist eine praktische und benutzerfreundliche Lösung für Firmen und Unternehmen, die eine effiziente und zuverlässige Möglichkeit suchen, um Schichtpläne zu erstellen und Arbeitszeiten zu verwalten.
 
+Die App erleichtert die Planung von Arbeitszeiten und hilft dabei, Personalengpässe zu vermeiden. Dazu generiert die Anwendung Schichtpläne aus den von den Mitarbeiter:innen bereitgestellten Verfügbarkeiten. Darüber hinaus können registrierte Benutzer:innen ihre Arbeitszeit über die NFC-Datenübertragungsfunktion der App erfassen, um ihre Sollarbeitsstunden im Blick zu behalten.
