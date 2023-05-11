@@ -1,4 +1,5 @@
-<img width="956" alt="Bildschirm­foto 2023-05-11 um 02 37 35" src="https://github.com/Svenjatron/Schichtplaner-App/assets/95627941/cf56dc91-b09b-4f7d-99e7-d00e339c69f9">
+
+<img width="1176" alt="Bildschirm­foto 2023-05-11 um 09 04 12" src="https://github.com/Svenjatron/Schichtplaner-App/assets/95627941/efb5ea0b-b2ed-4966-ad40-39e681192743">
 
 ### Loading Screen
 
