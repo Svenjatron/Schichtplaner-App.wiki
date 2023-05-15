@@ -1,6 +1,7 @@
 # Projektidee
 
-<img align="left" width="220" height="220" src="https://user-images.githubusercontent.com/95627941/236686983-69366eb4-2609-4c0b-a5b5-b169ff4bba3b.png">
+<img width="400" alt="Shedula_Logo" src="https://github.com/Svenjatron/Schichtplaner-App/assets/95627941/59259839-eee5-42a8-8332-9ec86d4995dd">
+
 
 ## Die Schichtplaner-App Shedula
 
